@@ -65,6 +65,7 @@ td select{padding:5px 8px}
  <button data-tab="orders">Ordres de réparation</button>
  <button data-tab="historique">Historique</button>
  <button data-tab="mech">Équipe</button>
+ <button data-tab="repertoire">Répertoire</button>
  <button data-tab="cash">Trésorerie</button>
  <div class="sp"></div>
  <button class="sm" data-act="export">Exporter les données</button>
@@ -94,11 +95,11 @@ td select{padding:5px 8px}
 </div>
 
 <script>
-const KEY="carlab_v1",ST=["En cours","Terminé","Payé","Partiellement payé"],SPLIT=0.5,DATA_VERSION="2";
+const KEY="carlab_v1",ST=["En cours","Terminé","Payé","Partiellement payé"],SPLIT=0.5,DATA_VERSION="3";
 const SEED_DATA={"mechanics":[{"id":"hu66go9","name":"Karim","rate":35},{"id":"0952paf","name":"Mehdi","rate":20}],"orders":[{"id":"wy6evf9","date":"2026-08-04","plate":"39288 219 22","vehicle":"Fiat Doblo","client":"Yacine","type":"Diagnostic ThinkDiag + effacement défauts","price":5000,"mechId":"","rate":0,"status":"Payé","amountPaid":5000},{"id":"xx31fz9","date":"2026-08-05","plate":"16263 221 22","vehicle":"Toyota Hilux","client":"Khaled S.","type":"Rotules et biellettes de direction","price":17000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":17000},{"id":"467boid","date":"2026-08-06","plate":"69579 124 22","vehicle":"Skoda Octavia","client":"Abdelkader Ben Amar","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"375xmq5","date":"2026-08-09","plate":"68012 218 22","vehicle":"Toyota Hilux","client":"M. Cherif","type":"Plaquettes AV","price":9500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":9500},{"id":"48q9zt9","date":"2026-08-09","plate":"85785 217 22","vehicle":"Peugeot 301","client":"Abdelkader Ben Amar","type":"Courroie d’accessoires","price":8000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":8000},{"id":"26q2l14","date":"2026-08-10","plate":"86006 220 22","vehicle":"Clio 4 1.5 dCi","client":"Karima","type":"Vidange 5W30 <Total> + filtre à huile","price":4500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":4500},{"id":"fa28fmp","date":"2026-08-11","plate":"82405 122 22","vehicle":"Clio 4 1.5 dCi","client":"Sarl Transport El-Wiam","type":"Vidange + filtres","price":5500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":5500},{"id":"i8o4i6s","date":"2026-08-13","plate":"55759 109 22","vehicle":"Clio 4 1.5 dCi","client":"Lotfi","type":"Courroie d’accessoires","price":8500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":8500},{"id":"53kj7n1","date":"2026-08-15","plate":"45095 224 22","vehicle":"Seat Ibiza","client":"Hadj Boumediene","type":"Vidange 5W30 <Total> + filtre à huile","price":6000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":6000},{"id":"yagyedw","date":"2026-08-15","plate":"47321 105 22","vehicle":"Renault Kangoo","client":"Tahar","type":"Plaquettes + disques AR","price":17000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":17000},{"id":"c8d2m4b","date":"2026-08-16","plate":"85626 121 22","vehicle":"Symbol 1.5 dCi","client":"Yacine","type":"Plaquettes AV","price":7000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":7000},{"id":"fytlwlq","date":"2026-08-17","plate":"66221 214 22","vehicle":"Toyota Hilux","client":"Imène","type":"Amortisseurs AV (la paire)","price":18500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":18500},{"id":"rgnoaf3","date":"2026-08-18","plate":"44311 222 22","vehicle":"Renault Kangoo","client":"Walid K.","type":"Joint de culasse","price":93500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":93500},{"id":"nhr9nsr","date":"2026-08-20","plate":"73841 108 22","vehicle":"Renault Kangoo","client":"Sarl Transport El-Wiam","type":"Joint de culasse","price":63500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":63500},{"id":"g6uresu","date":"2026-08-24","plate":"35191 207 22","vehicle":"Symbol 1.5 dCi","client":"Amine B.","type":"Remplacement durites + liquide de refroidissement","price":9000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":9000},{"id":"dgpbthg","date":"2026-08-25","plate":"74554 215 22","vehicle":"Renault Kangoo","client":"Imène","type":"Vidange + filtres","price":5500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":5500},{"id":"un31hx6","date":"2026-08-25","plate":"33974 214 22","vehicle":"Renault Kangoo","client":"Karima","type":"Amortisseurs AV (la paire)","price":17000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":17000},{"id":"sht0ub8","date":"2026-08-26","plate":"26879 108 22","vehicle":"Hyundai i10","client":"Walid K.","type":"Embrayage complet","price":50500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":50500},{"id":"tb1iw0y","date":"2026-08-26","plate":"32366 226 22","vehicle":"Kia Picanto","client":"Hadj Boumediene","type":"Embrayage complet","price":54500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":54500},{"id":"9c6qv7u","date":"2026-08-29","plate":"87228 125 22","vehicle":"Golf 7 1.6 TDI","client":"Hadj Boumediene","type":"Plaquettes AV","price":8500,"mechId":"hu66go9","rate":30,"status":"Terminé","amountPaid":0},{"id":"zqjobbr","date":"2026-08-29","plate":"63762 213 22","vehicle":"Fiat Doblo","client":"Djamel M.","type":"Joint de culasse","price":65000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":65000},{"id":"zxo9rvm","date":"2026-08-30","plate":"48069 225 22","vehicle":"Hyundai i10","client":"Imène","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"gb8ntcz","date":"2026-08-31","plate":"71645 121 22","vehicle":"Kia Picanto","client":"Fatima Z.","type":"Plaquettes AV","price":6500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":6500},{"id":"k0j5aw7","date":"2026-08-31","plate":"54520 125 22","vehicle":"Skoda Octavia","client":"Walid K.","type":"Plaquettes + disques AR","price":13000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":13000},{"id":"mkss8sw","date":"2026-09-01","plate":"51936 125 22","vehicle":"Symbol 1.5 dCi","client":"Amine B.","type":"Vidange + filtres","price":6000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":6000},{"id":"jpigu5g","date":"2026-09-02","plate":"96240 117 22","vehicle":"Chevrolet Spark","client":"Sarl Transport El-Wiam","type":"Joint de culasse","price":81500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":81500},{"id":"k7blu8j","date":"2026-09-02","plate":"04724 121 22","vehicle":"Symbol 1.5 dCi","client":"Amine B.","type":"Joint de culasse","price":89500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":89500},{"id":"h97pw3w","date":"2026-09-03","plate":"10048 120 22","vehicle":"Clio 4 1.5 dCi","client":"Samir","type":"Diagnostic ThinkDiag + effacement défauts","price":3500,"mechId":"","rate":0,"status":"Payé","amountPaid":3500},{"id":"5zulm3o","date":"2026-09-06","plate":"91329 216 22","vehicle":"Chevrolet Spark","client":"Abdelkader Ben Amar","type":"Embrayage complet","price":56000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":56000},{"id":"i1rvhur","date":"2026-09-08","plate":"59254 209 22","vehicle":"Chevrolet Spark","client":"M. Cherif","type":"Rotules et biellettes de direction","price":14500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":14500},{"id":"044vaco","date":"2026-09-09","plate":"16838 215 22","vehicle":"Renault Kangoo","client":"Amine B.","type":"Remplacement durites + liquide de refroidissement","price":11500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":11500},{"id":"87n1wvd","date":"2026-09-09","plate":"53397 105 22","vehicle":"Dacia Duster","client":"Sarl Transport El-Wiam","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"rs3zzb9","date":"2026-09-09","plate":"44144 215 22","vehicle":"Skoda Octavia","client":"Fatima Z.","type":"Vidange 5W30 <Total> + filtre à huile","price":6000,"mechId":"hu66go9","rate":30,"status":"Terminé","amountPaid":0},{"id":"f9m8agj","date":"2026-09-10","plate":"29757 211 22","vehicle":"Hyundai i10","client":"Khaled S.","type":"Embrayage complet","price":52000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":52000},{"id":"9igbr0c","date":"2026-09-13","plate":"73120 120 22","vehicle":"Symbol 1.5 dCi","client":"Djamel M.","type":"Nettoyage vanne EGR","price":10500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":10500},{"id":"qc5ib4x","date":"2026-09-14","plate":"99954 211 22","vehicle":"Dacia Logan MCV","client":"Karima","type":"Embrayage complet","price":42000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":42000},{"id":"0e68t4f","date":"2026-09-15","plate":"67798 220 22","vehicle":"Chevrolet Spark","client":"Djamel M.","type":"Vidange + filtres","price":5500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":5500},{"id":"77ygnb3","date":"2026-09-17","plate":"28481 221 22","vehicle":"Peugeot 208 1.2","client":"Tahar","type":"Kit distribution + pompe à eau","price":30500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":30500},{"id":"5i9uxz8","date":"2026-09-19","plate":"96178 109 22","vehicle":"Seat Ibiza","client":"Khaled S.","type":"Rotules et biellettes de direction","price":14000,"mechId":"hu66go9","rate":30,"status":"Terminé","amountPaid":0},{"id":"dcrtlir","date":"2026-09-19","plate":"91826 209 22","vehicle":"Fiat Doblo","client":"Imène","type":"Plaquettes AV","price":7000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":7000},{"id":"4adgwqv","date":"2026-09-20","plate":"04681 121 22","vehicle":"Peugeot 301","client":"Nacer","type":"Vidange + filtres","price":6000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":6000},{"id":"58bto6x","date":"2026-09-20","plate":"72138 119 22","vehicle":"Dacia Duster","client":"Abdelkader Ben Amar","type":"Amortisseurs AV (la paire)","price":18000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":18000},{"id":"po5nxk8","date":"2026-09-21","plate":"56308 219 22","vehicle":"Chevrolet Spark","client":"Karima","type":"Plaquettes AV","price":9500,"mechId":"hu66go9","rate":30,"status":"Terminé","amountPaid":0},{"id":"4fnmhfw","date":"2026-09-22","plate":"90000 108 22","vehicle":"Skoda Octavia","client":"Walid K.","type":"Joint de culasse","price":67000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":67000},{"id":"1b9jrsx","date":"2026-09-23","plate":"02248 221 22","vehicle":"Kia Picanto","client":"Imène","type":"Diagnostic ThinkDiag + effacement défauts","price":5000,"mechId":"","rate":0,"status":"Payé","amountPaid":5000},{"id":"gj9ow3y","date":"2026-09-23","plate":"83974 126 22","vehicle":"Seat Ibiza","client":"M. Cherif","type":"Plaquettes AV","price":7500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":7500},{"id":"877grsc","date":"2026-09-24","plate":"78359 107 22","vehicle":"Clio 4 1.5 dCi","client":"Tahar","type":"Embrayage complet","price":58000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":58000},{"id":"348bjui","date":"2026-09-26","plate":"14782 207 22","vehicle":"Golf 7 1.6 TDI","client":"Walid K.","type":"Nettoyage vanne EGR","price":11500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":11500},{"id":"3isp7ur","date":"2026-09-27","plate":"57585 116 22","vehicle":"Peugeot 301","client":"Khaled S.","type":"Joint de culasse","price":90500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":90500},{"id":"5pl2mh4","date":"2026-09-27","plate":"51019 221 22","vehicle":"Seat Ibiza","client":"Amine B.","type":"Vidange + filtres","price":5000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":5000},{"id":"7hvjt4p","date":"2026-09-27","plate":"94973 212 22","vehicle":"Hyundai i10","client":"Réda","type":"Vidange 5W30 <Total> + filtre à huile","price":4500,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":4500},{"id":"e9k3zhg","date":"2026-09-28","plate":"55514 205 22","vehicle":"Peugeot 301","client":"Hadj Boumediene","type":"Plaquettes + disques AR","price":14000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":14000},{"id":"fqkcn9h","date":"2026-09-29","plate":"59641 116 22","vehicle":"Dacia Duster","client":"Imène","type":"Embrayage complet","price":56000,"mechId":"hu66go9","rate":30,"status":"Payé","amountPaid":56000},{"id":"m4dsfke","date":"2026-09-29","plate":"27817 114 22","vehicle":"Dacia Logan MCV","client":"Khaled S.","type":"Diagnostic ThinkDiag + effacement défauts","price":4500,"mechId":"","rate":0,"status":"Payé","amountPaid":4500},{"id":"8k978p5","date":"2026-09-30","plate":"07976 212 22","vehicle":"Chevrolet Spark","client":"M. Cherif","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"lkpk9m6","date":"2026-10-03","plate":"45183 213 22","vehicle":"Peugeot 301","client":"Walid K.","type":"Courroie d’accessoires","price":9500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":9500},{"id":"7p4jul5","date":"2026-10-05","plate":"16121 105 22","vehicle":"Fiat Doblo","client":"Réda","type":"Diagnostic ThinkDiag + effacement défauts","price":3000,"mechId":"","rate":0,"status":"Payé","amountPaid":3000},{"id":"v6wfbqp","date":"2026-10-05","plate":"50445 114 22","vehicle":"Clio 4 1.5 dCi","client":"Khaled S.","type":"Remplacement durites + liquide de refroidissement","price":10500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":10500},{"id":"abvl3gp","date":"2026-10-06","plate":"62795 124 22","vehicle":"Renault Kangoo","client":"Tahar","type":"Joint de culasse","price":92500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":92500},{"id":"b2sjya2","date":"2026-10-10","plate":"16923 112 22","vehicle":"Seat Ibiza","client":"Djamel M.","type":"Kit distribution + pompe à eau","price":37000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":37000},{"id":"tq204su","date":"2026-10-11","plate":"23040 124 22","vehicle":"Chevrolet Spark","client":"M. Cherif","type":"Courroie d’accessoires","price":7000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":7000},{"id":"oukgoyi","date":"2026-10-12","plate":"44940 211 22","vehicle":"Seat Ibiza","client":"Khaled S.","type":"Amortisseurs AV (la paire)","price":23500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":23500},{"id":"w2pl6tc","date":"2026-10-13","plate":"82420 114 22","vehicle":"Skoda Octavia","client":"Walid K.","type":"Kit distribution + pompe à eau","price":45000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":45000},{"id":"mr37jnu","date":"2026-10-14","plate":"21870 205 22","vehicle":"Clio 4 1.5 dCi","client":"Fatima Z.","type":"Vidange + filtres","price":4500,"mechId":"0952paf","rate":20,"status":"Payé","amountPaid":4500},{"id":"6wwy7oa","date":"2026-10-15","plate":"69902 217 22","vehicle":"Kia Picanto","client":"Khaled S.","type":"Remplacement durites + liquide de refroidissement","price":12000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":12000},{"id":"dtc6v9t","date":"2026-10-15","plate":"55266 125 22","vehicle":"Chevrolet Spark","client":"M. Cherif","type":"Remplacement durites + liquide de refroidissement","price":12000,"mechId":"hu66go9","rate":35,"status":"Terminé","amountPaid":0},{"id":"p9ywbgp","date":"2026-10-15","plate":"23914 224 22","vehicle":"Peugeot 208 1.2","client":"Réda","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"8fghnzh","date":"2026-10-17","plate":"79838 225 22","vehicle":"Toyota Hilux","client":"Tahar","type":"Vidange + filtres","price":6500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":6500},{"id":"gevj30g","date":"2026-10-18","plate":"14825 122 22","vehicle":"Renault Kangoo","client":"Boualem","type":"Vidange + filtres","price":4500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":4500},{"id":"m3yexze","date":"2026-10-19","plate":"02315 223 22","vehicle":"Symbol 1.5 dCi","client":"Ets Bensaïd & Frères","type":"Plaquettes AV","price":7000,"mechId":"0952paf","rate":20,"status":"Payé","amountPaid":7000},{"id":"g91ifb3","date":"2026-10-21","plate":"09220 220 22","vehicle":"Kia Picanto","client":"Mohamed Larbi","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Payé","amountPaid":4000},{"id":"r9omvqf","date":"2026-10-24","plate":"40798 122 22","vehicle":"Hyundai i10","client":"Ets Bensaïd & Frères","type":"Diagnostic ThinkDiag + effacement défauts","price":5500,"mechId":"0952paf","rate":20,"status":"Payé","amountPaid":5500},{"id":"7p1gwka","date":"2026-10-26","plate":"19565 213 22","vehicle":"Chevrolet Spark","client":"Abdelkader Ben Amar","type":"Joint de culasse","price":87500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":87500},{"id":"fqu1to7","date":"2026-10-27","plate":"70149 213 22","vehicle":"Symbol 1.5 dCi","client":"Mohamed Larbi","type":"Amortisseurs AV (la paire)","price":24000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":24000},{"id":"n2kw7tq","date":"2026-10-28","plate":"15460 105 22","vehicle":"Dacia Logan MCV","client":"Nacer","type":"Kit distribution + pompe à eau","price":40000,"mechId":"hu66go9","rate":35,"status":"Terminé","amountPaid":0},{"id":"hvz13yg","date":"2026-10-29","plate":"57437 223 22","vehicle":"Hyundai i10","client":"Djamel M.","type":"Diagnostic ThinkDiag + effacement défauts","price":4000,"mechId":"","rate":0,"status":"Terminé","amountPaid":0},{"id":"o39wikj","date":"2026-10-29","plate":"26452 226 22","vehicle":"Dacia Logan MCV","client":"Fatima Z.","type":"Courroie d’accessoires","price":9000,"mechId":"0952paf","rate":20,"status":"Terminé","amountPaid":0},{"id":"q4ax03c","date":"2026-10-31","plate":"04032 222 22","vehicle":"Seat Ibiza","client":"M. Cherif","type":"Embrayage complet","price":55000,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":55000},{"id":"ytqannd","date":"2026-10-31","plate":"30999 106 22","vehicle":"Clio 4 1.5 dCi","client":"Karima","type":"Kit distribution + pompe à eau","price":46500,"mechId":"hu66go9","rate":35,"status":"En cours","amountPaid":0},{"id":"87dsig0","date":"2026-11-01","plate":"16276 108 22","vehicle":"Peugeot 208 1.2","client":"Ets Bensaïd & Frères","type":"Nettoyage vanne EGR","price":15000,"mechId":"hu66go9","rate":35,"status":"En cours","amountPaid":0},{"id":"9bs0x92","date":"2026-11-02","plate":"07693 214 22","vehicle":"Peugeot 208 1.2","client":"Yacine","type":"Courroie d’accessoires","price":8500,"mechId":"hu66go9","rate":35,"status":"En cours","amountPaid":0},{"id":"yq4xmml","date":"2026-11-02","plate":"48137 207 22","vehicle":"Peugeot 208 1.2","client":"Khaled S.","type":"Vidange + filtres","price":5000,"mechId":"0952paf","rate":20,"status":"En cours","amountPaid":0},{"id":"zde3042","date":"2026-11-02","plate":"84356 105 22","vehicle":"Renault Kangoo","client":"Samir","type":"Nettoyage vanne EGR","price":13500,"mechId":"hu66go9","rate":35,"status":"Payé","amountPaid":13500}],"payouts":[{"id":"56m4g5z","mechId":"","apprId":"hsg2a5u","amount":3000,"date":"2026-08-06","note":"Semaine"},{"id":"ld5skvy","mechId":"hu66go9","apprId":"","amount":2500,"date":"2026-08-06","note":"Fin de semaine"},{"id":"eesxs0c","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-08-13","note":"Semaine"},{"id":"uj1c1qu","mechId":"hu66go9","apprId":"","amount":6500,"date":"2026-08-13","note":"Acompte"},{"id":"1x8svcb","mechId":"hu66go9","apprId":"","amount":47500,"date":"2026-08-20","note":"Fin de semaine"},{"id":"r7uhs8h","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-08-20","note":"Semaine"},{"id":"b9m36ev","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-08-27","note":"Semaine"},{"id":"hnpex1c","mechId":"hu66go9","apprId":"","amount":41500,"date":"2026-08-27","note":"Fin de semaine"},{"id":"0eaedhv","mechId":"hu66go9","apprId":"","amount":66500,"date":"2026-09-03","note":"Acompte"},{"id":"sqtyexg","mechId":"","apprId":"hsg2a5u","amount":5000,"date":"2026-09-03","note":"Semaine"},{"id":"5wpiedk","mechId":"hu66go9","apprId":"","amount":47000,"date":"2026-09-10","note":"Fin de semaine"},{"id":"scke96d","mechId":"","apprId":"hsg2a5u","amount":5000,"date":"2026-09-10","note":"Semaine"},{"id":"ony2ug0","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-09-17","note":"Semaine"},{"id":"vpetlo5","mechId":"hu66go9","apprId":"","amount":23500,"date":"2026-09-17","note":"Acompte"},{"id":"sjr3tq6","mechId":"hu66go9","apprId":"","amount":41000,"date":"2026-09-24","note":"Acompte"},{"id":"vr6cyxx","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-09-24","note":"Semaine"},{"id":"1e70nqb","mechId":"","apprId":"hsg2a5u","amount":4000,"date":"2026-10-01","note":"Semaine"},{"id":"w1iul8r","mechId":"hu66go9","apprId":"","amount":49000,"date":"2026-10-01","note":"Fin de semaine"},{"id":"sk0y8ht","mechId":"","apprId":"hsg2a5u","amount":6000,"date":"2026-10-08","note":"Semaine"},{"id":"zfnx5xb","mechId":"hu66go9","apprId":"","amount":41500,"date":"2026-10-08","note":"Fin de semaine"},{"id":"pe3frob","mechId":"hu66go9","apprId":"","amount":40500,"date":"2026-10-15","note":"Fin de semaine"},{"id":"r322ym9","mechId":"","apprId":"hsg2a5u","amount":7200,"date":"2026-10-15","note":"Semaine"},{"id":"1eoqc1u","mechId":"","apprId":"hsg2a5u","amount":7200,"date":"2026-10-22","note":"Semaine"},{"id":"ze8atre","mechId":"hu66go9","apprId":"","amount":11500,"date":"2026-10-22","note":"Acompte"},{"id":"ogrmxrz","mechId":"hu66go9","apprId":"","amount":30000,"date":"2026-10-29","note":"Acompte"}],"apprentices":[{"id":"hsg2a5u","name":"Sofiane","daily":1200,"mechId":"0952paf"}],"days":[{"id":"8d9wor4","apprId":"hsg2a5u","date":"2026-08-03","rate":1000,"mechId":"","mechPart":0},{"id":"tjr3zgn","apprId":"hsg2a5u","date":"2026-08-04","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"0e4usti","apprId":"hsg2a5u","date":"2026-08-05","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"es1fmm8","apprId":"hsg2a5u","date":"2026-08-08","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"mbugq57","apprId":"hsg2a5u","date":"2026-08-09","rate":1000,"mechId":"","mechPart":0},{"id":"8ocw551","apprId":"hsg2a5u","date":"2026-08-10","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"xm8q97w","apprId":"hsg2a5u","date":"2026-08-11","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"fb13dc4","apprId":"hsg2a5u","date":"2026-08-12","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"zhwhqhp","apprId":"hsg2a5u","date":"2026-08-13","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"rn3ahc7","apprId":"hsg2a5u","date":"2026-08-15","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"imtlt1s","apprId":"hsg2a5u","date":"2026-08-16","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"1mfzyxn","apprId":"hsg2a5u","date":"2026-08-17","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"5qupv9f","apprId":"hsg2a5u","date":"2026-08-18","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"lf3loot","apprId":"hsg2a5u","date":"2026-08-19","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"3crsfcr","apprId":"hsg2a5u","date":"2026-08-20","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"vey761u","apprId":"hsg2a5u","date":"2026-08-22","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"rhd7ipu","apprId":"hsg2a5u","date":"2026-08-23","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"oqraskr","apprId":"hsg2a5u","date":"2026-08-24","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"7e9irrz","apprId":"hsg2a5u","date":"2026-08-25","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"fxz9a9a","apprId":"hsg2a5u","date":"2026-08-26","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"cuibb5d","apprId":"hsg2a5u","date":"2026-08-27","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"g2dmj5m","apprId":"hsg2a5u","date":"2026-08-29","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"mct7642","apprId":"hsg2a5u","date":"2026-08-31","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"g0zegtz","apprId":"hsg2a5u","date":"2026-09-01","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"albp6pc","apprId":"hsg2a5u","date":"2026-09-02","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"naatkym","apprId":"hsg2a5u","date":"2026-09-03","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"15gvwlp","apprId":"hsg2a5u","date":"2026-09-05","rate":1000,"mechId":"","mechPart":0},{"id":"02c6fj2","apprId":"hsg2a5u","date":"2026-09-07","rate":1000,"mechId":"","mechPart":0},{"id":"5lkn6em","apprId":"hsg2a5u","date":"2026-09-08","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"i5g60hx","apprId":"hsg2a5u","date":"2026-09-09","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"gs5bz4v","apprId":"hsg2a5u","date":"2026-09-10","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"ud1zovg","apprId":"hsg2a5u","date":"2026-09-12","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"7ju3mq9","apprId":"hsg2a5u","date":"2026-09-13","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"h3kyqo0","apprId":"hsg2a5u","date":"2026-09-14","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"kbla7it","apprId":"hsg2a5u","date":"2026-09-15","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"sizk7o3","apprId":"hsg2a5u","date":"2026-09-16","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"xcydh87","apprId":"hsg2a5u","date":"2026-09-17","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"athuh38","apprId":"hsg2a5u","date":"2026-09-19","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"ojvlyx1","apprId":"hsg2a5u","date":"2026-09-20","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"47i3zc6","apprId":"hsg2a5u","date":"2026-09-21","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"zglgm7w","apprId":"hsg2a5u","date":"2026-09-22","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"bkin8zz","apprId":"hsg2a5u","date":"2026-09-23","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"qoi5szu","apprId":"hsg2a5u","date":"2026-09-24","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"mxhdd1m","apprId":"hsg2a5u","date":"2026-09-26","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"e4ehkro","apprId":"hsg2a5u","date":"2026-09-27","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"0v9xc90","apprId":"hsg2a5u","date":"2026-09-28","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"qngyecm","apprId":"hsg2a5u","date":"2026-09-30","rate":1000,"mechId":"hu66go9","mechPart":500.0},{"id":"kgwkaxh","apprId":"hsg2a5u","date":"2026-10-04","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"iqh6nsh","apprId":"hsg2a5u","date":"2026-10-05","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"in6zeox","apprId":"hsg2a5u","date":"2026-10-06","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"illn7yn","apprId":"hsg2a5u","date":"2026-10-07","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"835zcsa","apprId":"hsg2a5u","date":"2026-10-08","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"sy7usjq","apprId":"hsg2a5u","date":"2026-10-10","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"rek5tq2","apprId":"hsg2a5u","date":"2026-10-11","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"3foozdx","apprId":"hsg2a5u","date":"2026-10-12","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"zx3a0dv","apprId":"hsg2a5u","date":"2026-10-13","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"on63ky8","apprId":"hsg2a5u","date":"2026-10-14","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"azsqszt","apprId":"hsg2a5u","date":"2026-10-15","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"p3lbu08","apprId":"hsg2a5u","date":"2026-10-17","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"i0ya4vy","apprId":"hsg2a5u","date":"2026-10-18","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"wf0t8d5","apprId":"hsg2a5u","date":"2026-10-19","rate":1200,"mechId":"","mechPart":0},{"id":"p1klc82","apprId":"hsg2a5u","date":"2026-10-20","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"5fhab75","apprId":"hsg2a5u","date":"2026-10-21","rate":1200,"mechId":"hu66go9","mechPart":600.0},{"id":"l6ika5b","apprId":"hsg2a5u","date":"2026-10-22","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"j7qtl57","apprId":"hsg2a5u","date":"2026-10-25","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"jrrne32","apprId":"hsg2a5u","date":"2026-10-26","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"yrnknh1","apprId":"hsg2a5u","date":"2026-10-27","rate":1200,"mechId":"","mechPart":0},{"id":"2kfsfxn","apprId":"hsg2a5u","date":"2026-10-28","rate":1200,"mechId":"","mechPart":0},{"id":"st2z2iw","apprId":"hsg2a5u","date":"2026-10-29","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"cnnkei1","apprId":"hsg2a5u","date":"2026-10-31","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"kk3fo7m","apprId":"hsg2a5u","date":"2026-11-01","rate":1200,"mechId":"0952paf","mechPart":600.0},{"id":"r5fxbix","apprId":"hsg2a5u","date":"2026-11-03","rate":1200,"mechId":"0952paf","mechPart":600.0}]};
 /* ============ INITIALISATION (variables avant tout) ============ */
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){alert("Sauvegarde impossible. Utilisez « Exporter les données ».")}};
-let S={mechanics:[],orders:[],payouts:[],apprentices:[],days:[]};
+let S={mechanics:[],orders:[],payouts:[],apprentices:[],days:[],clients:[],vehicles:[]};
 let tab="orders",editId=null,filter="Tous",periodOr="all",filterOr="Tous",dateFromOr="",dateToOr="";
 let pendingPartialId=null, pendingPartialOld=null;
 /* ============ SAUVEGARDE AUTO ============ */
@@ -194,17 +195,61 @@ const wage=id=>S.days.filter(d=>d.apprId===id).reduce((a,d)=>a+d.rate,0);
 const paidTo=(k,id)=>S.payouts.filter(p=>p[k]===id).reduce((a,p)=>a+p.amount,0);
 const comm=o=>o.status==="Payé"?(o.price||0)*(o.rate||0)/100:(o.status==="Partiellement payé"?(o.amountPaid||0)*(o.rate||0)/100:0);
 const due=(k,id)=>k==="mechId"?S.orders.filter(o=>o.mechId===id&&(o.status==="Payé"||o.status==="Partiellement payé")).reduce((a,o)=>a+comm(o),0)-mpart(id)-paidTo("mechId",id):wage(id)-paidTo("apprId",id);
+/* ============ RÉPERTOIRE CLIENTS / VÉHICULES ============ */
+const norm=s=>String(s==null?"":s).trim().toLowerCase().replace(/\s+/g," ");
+const nplate=s=>String(s==null?"":s).replace(/[\s-]/g,"").toUpperCase();
+function upsertClient(name){
+ const n=norm(name);if(!n)return "";
+ let c=S.clients.find(x=>norm(x.name)===n);
+ if(c)return c.id;
+ c={id:uid(),name:String(name).trim(),phone:""};
+ S.clients.push(c);return c.id;
+}
+function upsertVehicle(plate,model,cid){
+ const np=nplate(plate);
+ if(np){
+  let v=S.vehicles.find(x=>nplate(x.plate)===np);
+  if(!v){v={id:uid(),plate:String(plate).trim(),model:"",clientId:""};S.vehicles.push(v);}
+  if(model&&!v.model)v.model=String(model).trim();
+  if(cid&&!v.clientId)v.clientId=cid;
+  return v.id;
+ }
+ if(norm(model)){
+  let v=S.vehicles.find(x=>!nplate(x.plate)&&norm(x.model)===norm(model));
+  if(!v){v={id:uid(),plate:"",model:String(model).trim(),clientId:cid||""};S.vehicles.push(v);}
+  else if(cid&&!v.clientId)v.clientId=cid;
+  return v.id;
+ }
+ return "";
+}
+function backfillFromOrders(){
+ S.orders.slice().sort((a,b)=>String(a.date||"").localeCompare(String(b.date||""))).forEach(o=>{upsertVehicle(o.plate,o.vehicle,upsertClient(o.client));});
+}
+function syncFromOrder(o,prev){
+ if(prev){
+  if(norm(prev.client)&&norm(prev.client)!==norm(o.client)){
+   const c=S.clients.find(x=>norm(x.name)===norm(prev.client));
+   if(c&&norm(o.client)&&!S.orders.some(x=>norm(x.client)===norm(prev.client)))c.name=String(o.client).trim();
+  }
+  if(nplate(prev.plate)&&nplate(prev.plate)!==nplate(o.plate)){
+   const v=S.vehicles.find(x=>nplate(x.plate)===nplate(prev.plate));
+   if(v&&nplate(o.plate)&&!S.orders.some(x=>nplate(x.plate)===nplate(prev.plate)))v.plate=String(o.plate).trim();
+  }
+ }
+ upsertVehicle(o.plate,o.vehicle,upsertClient(o.client));
+}
 /* ============ RENDER ============ */
 function render(){
  document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
- $("#main").innerHTML=tab==="orders"?vOrders():tab==="historique"?vHistorique():tab==="mech"?vMech():vCash();
+ $("#main").innerHTML=tab==="orders"?vOrders():tab==="historique"?vHistorique():tab==="mech"?vMech():tab==="cash"?vCash():vRep();
 }
 /* ============ CHARGEMENT DES DONNÉES ============ */
 let storedVer=localStorage.getItem(KEY+"_ver");
 try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
-if(!localStorage.getItem(KEY)){S=Object.assign({mechanics:[],orders:[],payouts:[],apprentices:[],days:[]},SEED_DATA);save();render();localStorage.setItem(KEY+"_ver",DATA_VERSION);}
+if(!localStorage.getItem(KEY)){S=Object.assign({mechanics:[],orders:[],payouts:[],apprentices:[],days:[],clients:[],vehicles:[]},SEED_DATA);save();localStorage.setItem(KEY+"_ver",DATA_VERSION);}
 S.orders.forEach(o=>{if(o.amountPaid===undefined)o.amountPaid=0;if(o.rate===undefined)o.rate=0;});
-if(localStorage.getItem(KEY)&&storedVer===DATA_VERSION)render();
+if(storedVer!==DATA_VERSION){backfillFromOrders();localStorage.setItem(KEY+"_ver",DATA_VERSION);save();}
+render();
  if(localStorage.getItem("carlab_backup_enabled")==="1"){
   autoBackup.enabled=true;startAutoBackup();updateBackupIndicator();
  }
@@ -215,12 +260,15 @@ function vOrders(){
  <section class="card"><h2>${editId?"Modifier l’ordre":"Nouveau véhicule entrant"}</h2>
  <div class="grid">
   <label>Date<input id="f-date" type="date" value="${e.date}"></label>
-  <label>Véhicule<input id="f-vehicle" placeholder="Golf 7 1.6 TDI" value="${esc(e.vehicle)}"></label>
-  <label>Immatriculation<input id="f-plate" value="${esc(e.plate)}"></label>
-  <label>Client<input id="f-client" value="${esc(e.client)}"></label>
+  <label>Véhicule<input id="f-vehicle" list="dl-models" placeholder="Golf 7 1.6 TDI" value="${esc(e.vehicle)}"></label>
+  <label>Immatriculation<input id="f-plate" list="dl-plates" value="${esc(e.plate)}"></label>
+  <label>Client<input id="f-client" list="dl-clients" value="${esc(e.client)}"></label>
   <label class="w2">Intervention<input id="f-type" placeholder="Vidange + filtres, plaquettes AV…" value="${esc(e.type)}"></label>
   <label>Mécanicien<select id="f-mech"><option value="">Sans mécanicien (moi)</option>${S.mechanics.map(m=>`<option value="${m.id}" ${m.id===e.mechId?"selected":""}>${esc(m.name)} (${m.rate} %)</option>`).join("")}</select></label>
  </div>
+ <datalist id="dl-clients">${S.clients.map(c=>`<option value="${esc(c.name)}">`).join("")}</datalist>
+ <datalist id="dl-plates">${S.vehicles.filter(v=>v.plate).map(v=>`<option value="${esc(v.plate)}">`).join("")}</datalist>
+ <datalist id="dl-models">${[...new Map(S.vehicles.filter(v=>v.model).map(v=>[norm(v.model),v.model])).values()].map(m=>`<option value="${esc(m)}">`).join("")}</datalist>
  <div class="row"><button class="pri" data-act="saveOrder">Enregistrer l’ordre</button>${editId?`<button data-act="cancelEdit">Annuler</button>`:""}</div></section>
  <div class="empty" style="margin-top:10px">Le prix et le paiement se définissent dans l’onglet Historique via le bouton « Payer » sur la commande.</div>`;
 }
@@ -311,9 +359,10 @@ document.addEventListener("click",ev=>{
   const vehicle=val("#f-vehicle"),plate=val("#f-plate");
   if(!vehicle&&!plate)return alert("Indique au moins le véhicule ou l’immatriculation.");
   const mechId=$("#f-mech").value,old=S.orders.find(o=>o.id===editId);
-  const rate=mechId?(old&&old.mechId===mechId?old.rate:mech(mechId).rate):0;
+  const prev=old?{client:old.client,plate:old.plate}:null;
   const o={id:editId||uid(),date:$("#f-date").value||today(),vehicle,plate,client:val("#f-client"),type:val("#f-type"),price:editId?(old.price||0):0,mechId,rate:editId?(old.rate||0):(mechId?mech(mechId).rate:0),status:editId?(old.status||"En cours"):"En cours",amountPaid:old?old.amountPaid:0};
   if(old)Object.assign(old,o);else S.orders.push(o);
+  syncFromOrder(o,prev);
   editId=null;save();render();
  }else if(a==="cancelEdit"){editId=null;render()}
  else if(a==="edit"){tab="orders";editId=id;render();scrollTo(0,0)}
@@ -353,7 +402,50 @@ document.addEventListener("click",ev=>{
   S.days.push({id:uid(),apprId:aid,date,rate:x.daily,mechId:m2,mechPart:m2?x.daily*SPLIT:0});save();render();
  }else if(a==="delDay"){if(confirm("Supprimer cette journée ?")){S.days=S.days.filter(d=>d.id!==id);save();render()}
  }else if(a==="delPay"){if(confirm("Supprimer ce versement ?")){S.payouts=S.payouts.filter(p=>p.id!==id);save();render()}}
- else if(a==="allPeriod"){periodOr="all";dateFromOr="";dateToOr="";render()}
+ else if(a==="addClient"){
+  const name=val("#c-name");
+  if(!norm(name))return alert("Indique le nom du client.");
+  if(S.clients.some(c=>norm(c.name)===norm(name)))return alert("Ce client existe déjà dans le répertoire.");
+  S.clients.push({id:uid(),name,phone:val("#c-phone")});save();render();
+ }else if(a==="delClient"){
+  if(confirm("Supprimer ce client du répertoire ? Les ordres passés restent inchangés.")){S.clients=S.clients.filter(c=>c.id!==id);save();render()}
+ }else if(a==="renClient"){
+  const c=S.clients.find(x=>x.id===id);if(!c)return;
+  const nn=prompt("Nouveau nom pour "+c.name+" :",c.name);
+  if(nn===null)return;
+  const nv=String(nn).trim();
+  if(!norm(nv)||norm(nv)===norm(c.name))return;
+  const dup=S.clients.find(x=>x.id!==id&&norm(x.name)===norm(nv));
+  S.orders.forEach(o=>{if(norm(o.client)===norm(c.name))o.client=nv;});
+  if(dup){if(!dup.phone)dup.phone=c.phone||"";S.clients=S.clients.filter(x=>x.id!==id);}else c.name=nv;
+  save();render();
+ }else if(a==="addVehicle"){
+  const plate=val("#v-plate"),model=val("#v-model"),cid=$("#v-client").value;
+  if(!nplate(plate)&&!norm(model))return alert("Indique au moins l'immatriculation ou le modèle.");
+  if(nplate(plate)&&S.vehicles.some(v=>nplate(v.plate)===nplate(plate)))return alert("Ce véhicule (immat) existe déjà dans le répertoire.");
+  if(!nplate(plate)&&S.vehicles.some(v=>!nplate(v.plate)&&norm(v.model)===norm(model)))return alert("Ce modèle existe déjà dans le répertoire.");
+  S.vehicles.push({id:uid(),plate,model,clientId:cid});save();render();
+ }else if(a==="delVeh"){
+  if(confirm("Supprimer ce véhicule du répertoire ? Les ordres passés restent inchangés.")){S.vehicles=S.vehicles.filter(v=>v.id!==id);save();render()}
+ }else if(a==="renVehPlate"){
+  const v=S.vehicles.find(x=>x.id===id);if(!v)return;
+  const nn=prompt("Nouvelle immatriculation :",v.plate);
+  if(nn===null)return;
+  const np=String(nn).trim();
+  if(!nplate(np))return alert("Immatriculation invalide.");
+  if(S.vehicles.some(x=>x.id!==id&&nplate(x.plate)===nplate(np)))return alert("Un autre véhicule a déjà cette immatriculation.");
+  S.orders.forEach(o=>{if(nplate(o.plate)===nplate(v.plate))o.plate=np;});
+  v.plate=np;save();render();
+ }else if(a==="renVehModel"){
+  const v=S.vehicles.find(x=>x.id===id);if(!v)return;
+  const nn=prompt("Nouveau modèle :",v.model);
+  if(nn===null)return;
+  const nm=String(nn).trim();
+  if(!norm(nm))return alert("Indique le modèle.");
+  if(v.plate)S.orders.forEach(o=>{if(nplate(o.plate)===nplate(v.plate))o.vehicle=nm;});
+  else S.orders.forEach(o=>{if(!nplate(o.plate)&&norm(o.vehicle)===norm(v.model))o.vehicle=nm;});
+  v.model=nm;save();render();
+ }else if(a==="allPeriod"){periodOr="all";dateFromOr="";dateToOr="";render()}
  else if(a==="orfilt"){filterOr=t.dataset.v;render()}
  else if(a&&a.startsWith("orf-")){periodOr=a.slice(4);dateFromOr="";dateToOr="";render()}
  else if(a==="clearRangeOr"||a==="clearRangeCash"){dateFromOr="";dateToOr="";periodOr="all";render()}
@@ -366,7 +458,7 @@ document.addEventListener("click",ev=>{
  }else if(a==="backupConfig"){chooseBackupFolder();}
  else if(a==="clearDb"){
   if(confirm("Vider entièrement la base de données ? Cette action est irréversible.")){
-   S={mechanics:[],orders:[],payouts:[],apprentices:[],days:[]};
+   S={mechanics:[],orders:[],payouts:[],apprentices:[],days:[],clients:[],vehicles:[]};
    save();render();
   }
  }else if(a==="import"){$("#imp").click()}
@@ -384,6 +476,8 @@ document.addEventListener("change",ev=>{
   save();render();
  }
  else if(t.dataset.appmech){appr(t.dataset.appmech).mechId=t.value;save();render()}
+ else if(t.dataset.cliphone){const c=S.clients.find(x=>x.id===t.dataset.cliphone);if(c){c.phone=t.value.trim();save()}}
+ else if(t.dataset.vehclient){const v=S.vehicles.find(x=>x.id===t.dataset.vehclient);if(v){v.clientId=t.value;save();render()}}
  else if(t.id==="period"||t.id==="dfCash"||t.id==="dtCash"){periodOr="all";render()}
  else if(t.id==="dfOr"){dateFromOr=t.value;periodOr="all";render()}
  else if(t.id==="dtOr"){dateToOr=t.value;periodOr="all";render()}
@@ -391,10 +485,25 @@ document.addEventListener("change",ev=>{
  else if(t.id==="pm-amount"||t.id==="pm-total-price"){updateRestePreview();}
  else if(t.id==="imp"&&t.files[0]){
   const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);
-   if(!d.orders||!d.mechanics)throw 0;if(confirm("Remplacer les données actuelles par cette sauvegarde ?")){S=Object.assign({mechanics:[],orders:[],payouts:[],apprentices:[],days:[]},d);localStorage.setItem(KEY+"_ver",DATA_VERSION);save();render()}
+   if(!d.orders||!d.mechanics)throw 0;if(confirm("Remplacer les données actuelles par cette sauvegarde ?")){S=Object.assign({mechanics:[],orders:[],payouts:[],apprentices:[],days:[]},d,{clients:Array.isArray(d.clients)?d.clients:[],vehicles:Array.isArray(d.vehicles)?d.vehicles:[]});if(!Array.isArray(d.clients)||!Array.isArray(d.vehicles))backfillFromOrders();localStorage.setItem(KEY+"_ver",DATA_VERSION);save();render()}
   }catch(e){alert("Fichier de sauvegarde invalide.")}};r.readAsText(t.files[0]);t.value="";
   }
  });
+/* ============ AUTOREMPLISSAGE CLIENTS / VÉHICULES ============ */
+document.addEventListener("input",ev=>{
+ const t=ev.target;
+ if(t.id==="f-plate"){
+  const v=S.vehicles.find(x=>nplate(x.plate)===nplate(t.value));
+  if(v){
+   if(!val("#f-vehicle")&&v.model)$("#f-vehicle").value=v.model;
+   const c=S.clients.find(x=>x.id===v.clientId);
+   if(!val("#f-client")&&c)$("#f-client").value=c.name;
+  }
+ }else if(t.id==="f-vehicle"){
+  const ms=S.vehicles.filter(x=>x.plate&&norm(x.model)===norm(t.value));
+  if(ms.length===1&&!val("#f-plate"))$("#f-plate").value=ms[0].plate;
+ }
+});
 /* ============ MODAL PAIEMENT ============ */
 function openPartialModal(o){
  pendingPartialId=o.id;pendingPartialOld=o.status;
@@ -499,6 +608,24 @@ function vHistorique(){
   <button data-act="clearRangeOr" style="align-self:flex-end;padding:8px 14px">Effacer dates</button>
  </div></div>
  ${list.length?`<table><thead><tr><th>Date</th><th>Véhicule</th><th>Client</th><th>Intervention</th><th>Mécanicien</th><th class="n">Prix</th><th class="n">Commission</th><th>Statut</th><th></th></tr></thead><tbody>${rows}</tbody></table>`:`<div class="empty">Aucun ordre trouvé avec ces filtres.</div>`}`;
+}
+/* ============ VUE RÉPERTOIRE ============ */
+function vRep(){
+ const ordC=name=>S.orders.filter(o=>norm(o.client)===norm(name));
+ const ordV=v=>v.plate?S.orders.filter(o=>nplate(o.plate)===nplate(v.plate)):S.orders.filter(o=>!nplate(o.plate)&&norm(o.vehicle)===norm(v.model));
+ const tot=l=>l.reduce((a,o)=>a+(o.price||0),0);
+ const rest=l=>l.filter(o=>o.status!=="Payé").reduce((a,o)=>a+(o.price||0)-(o.amountPaid||0),0);
+ const cls=S.clients.slice().sort((a,b)=>String(a.name||"").localeCompare(String(b.name||"")));
+ const vhs=S.vehicles.slice().sort((a,b)=>String(a.model||"").localeCompare(String(b.model||"")));
+ const crows=cls.map(c=>{const l=ordC(c.name),r=rest(l);return `<tr><td>${esc(c.name)}</td><td><input data-cliphone="${c.id}" value="${esc(c.phone||"")}" placeholder="Téléphone…" style="width:130px"></td><td class="n">${l.length}</td><td class="n">${fmt(tot(l))}</td><td class="n ${r>0?"wa":"mu"}">${fmt(r)}</td><td class="n"><button class="lnk" data-act="renClient" data-id="${c.id}">Renommer</button><button class="lnk" data-act="delClient" data-id="${c.id}">Supprimer</button></td></tr>`}).join("");
+ const vrows=vhs.map(v=>{const l=ordV(v),r=rest(l);return `<tr><td>${v.plate?esc(v.plate):"<span class='mu'>–</span>"}</td><td>${esc(v.model)}</td><td><select data-vehclient="${v.id}"><option value="">Aucun</option>${cls.map(c=>`<option value="${c.id}" ${c.id===v.clientId?"selected":""}>${esc(c.name)}</option>`).join("")}</select></td><td class="n">${l.length}</td><td class="n">${fmt(tot(l))}</td><td class="n ${r>0?"wa":"mu"}">${fmt(r)}</td><td class="n"><button class="lnk" data-act="renVehModel" data-id="${v.id}">Modèle</button>${v.plate?`<button class="lnk" data-act="renVehPlate" data-id="${v.id}">Immat</button>`:""}<button class="lnk" data-act="delVeh" data-id="${v.id}">Supprimer</button></td></tr>`}).join("");
+ return `<h1>Répertoire</h1>
+ <h2>Clients</h2>
+ <section class="card"><div class="row"><label>Nom<input id="c-name"></label><label>Téléphone<input id="c-phone"></label><button class="pri" data-act="addClient" style="align-self:flex-end">Ajouter le client</button></div></section>
+ ${cls.length?`<table><thead><tr><th>Nom</th><th>Téléphone</th><th class="n">Ordres</th><th class="n">CA total</th><th class="n">Reste à encailler</th><th></th></tr></thead><tbody>${crows}</tbody></table>`:`<div class="empty">Aucun client. Ils s'ajoutent automatiquement à la première commande, ou ajoute-les ici.</div>`}
+ <h2 style="margin-top:36px">Véhicules</h2>
+ <section class="card"><div class="row"><label>Immatriculation<input id="v-plate" placeholder="Optionnel"></label><label>Modèle<input id="v-model" placeholder="Clio 4 1.5 dCi"></label><label>Client<select id="v-client"><option value="">Aucun</option>${cls.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("")}</select></label><button class="pri" data-act="addVehicle" style="align-self:flex-end">Ajouter le véhicule</button></div></section>
+ ${vhs.length?`<table><thead><tr><th>Immat</th><th>Modèle</th><th>Client</th><th class="n">Ordres</th><th class="n">CA total</th><th class="n">Reste à encailler</th><th></th></tr></thead><tbody>${vrows}</tbody></table><p class="mu">Renommer un modèle ou une immat met à jour les ordres passés correspondants. Les stats sont calculées à partir du texte des ordres.</p>`:`<div class="empty">Aucun véhicule. Ils s'ajoutent automatiquement à la première commande, ou ajoute-les ici.</div>`}`;
 }
 </script>
 </body></html>
