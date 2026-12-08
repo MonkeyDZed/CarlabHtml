@@ -1,0 +1,1775 @@
+{
+  "head" : {
+    "vars" : [ "make", "makeLabel", "model", "modelLabel", "inception", "discontinued" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1510330"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gonow Minivan"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1537235"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "type" : "literal",
+        "value" : "Q1537235"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1537238"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "type" : "literal",
+        "value" : "Q1537238"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1537239"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "type" : "literal",
+        "value" : "Q1537239"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1537240"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "type" : "literal",
+        "value" : "Q1537240"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q197541"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1537242"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Gonow"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gonow GX6"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6544520"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan X60"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12072652"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Tongyue"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12217438"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI TB 400"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16040510"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC Binyue"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16040511"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC Heyue"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16040513"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC Yueyue"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16688353"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Refine S5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19838842"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer A30"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19838847"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer A50"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19838868"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer A80"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19838877"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Scania Touring"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20388731"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI M 260"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21034334"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI K 66"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21656772"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI K 120"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21656774"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI M 120"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25385360"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan 720"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25385435"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan 820"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25385448"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine S3"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25385449"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine M2"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30949280"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer KLQ6115GQ"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44954504"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine S2"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50321724"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan X70"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50321941"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC Refine S7"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52197125"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC iEV6E"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55126540"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Sunray"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55238537"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan X80"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55394464"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine M4"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55445530"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Heyue A20"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55631361"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine M3"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55631363"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine M5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55631364"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine M6"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56042358"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Heyue A30"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56300422"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI Atakor"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56300425"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI Numidia Lux"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307333"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI B 400"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307335"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI B 260"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307336"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI C 260"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307341"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI M 350"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307345"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI TC 260"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307358"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI 100 L6"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307362"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI 100 V8"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56307363"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI M 230"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56372512"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "type" : "literal",
+        "value" : "Q56372512"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57833755"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine R3"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65058923"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Refine S4"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65077196"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer Paradise"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65082583"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer H5C"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65082605"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer Longwei"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65082611"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer Yujun"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65087170"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Shuailing T6"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65090767"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan Foison"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65121027"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Refine A60"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65121051"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan Lotto"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65130321"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI Safir"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381695"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65130461"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "SNVI Fennec"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102287293"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Jiayue A5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1855184"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104542683"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Dongnan qiche"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Soueast DX5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104713670"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Sol X7"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104857407"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC V7"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q104866199"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Shuailing T8"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105605010"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Jiayue X4"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105846539"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan Xingshun"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105954563"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cowin X5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105954661"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cowin V3"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105954777"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cowin E5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105954942"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cowin E3"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106413392"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Jiayue X8"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106685583"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Sehol QX"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107006818"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Sehol E10X"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107185517"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sehol E20X"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1465351"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107393912"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lifan"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifan LF110-S"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108021779"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Xuandu"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108919539"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Scania Fencer"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1855184"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109537972"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Dongnan qiche"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Soueast DX9"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111938206"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Sehol X6"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112323513"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Ruiling"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q98145436"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115925803"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Jetour"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jetour Dashing"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q118322190"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Hunter"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50379347"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123273166"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cowin Auto"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kaiyi Shiyue"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129177268"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Yiwei 3"
+      },
+      "inception" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-06-01T00:00:00Z"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1617677"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130614898"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Higer Bus"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Higer KLQ6956GHEV"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131329003"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Maextro S800"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136174980"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moskvich 5"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136500833"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "JAC Van Baolu"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q98145436"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136707591"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Jetour"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jetour Zongheng G700"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q98145436"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136723100"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Jetour"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jetour Zongheng F700"
+      }
+    }, {
+      "make" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q545579"
+      },
+      "model" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139915788"
+      },
+      "makeLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "JAC"
+      },
+      "modelLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Maextro V800 and V680"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "Higer": [
+    {
+      "id": "Q37472777",
+      "label": "Higer",
+      "desc": "family name"
+    },
+    {
+      "id": "Q1617677",
+      "label": "Higer",
+      "desc": "Chinese manufacturer of buses and coaches"
+    },
+    {
+      "id": "Q94979017",
+      "label": "Higersberger",
+      "desc": "family name"
+    },
+    {
+      "id": "Q12259123",
+      "label": "Higer lighthouse",
+      "desc": "lighthouse in Gipuzkoa, Basque Country, Spain"
+    },
+    {
+      "id": "Q19838877",
+      "label": "Scania Touring",
+      "desc": "coach model from Scania with bodywork by Higer"
+    }
+  ],
+  "Soueast": [
+    {
+      "id": "Q1855184",
+      "label": "Soueast",
+      "desc": "Chinese automobile manufacturing company based in Fuzhou, Fujian"
+    },
+    {
+      "id": "Q272268",
+      "label": "Mitsubishi Lancer",
+      "desc": "car model"
+    },
+    {
+      "id": "Q1939855",
+      "label": "Mitsubishi Freeca",
+      "desc": "vehicle manufactured by Mitsubishi Motors from 1997 to 2017"
+    },
+    {
+      "id": "Q85771148",
+      "label": "Jetour X90",
+      "desc": "Chinese mid-size crossover"
+    },
+    {
+      "id": "Q57737509",
+      "label": "Soueast DX3",
+      "desc": "Chinese automobile"
+    }
+  ],
+  "Lifan": [
+    {
+      "id": "Q1200097",
+      "label": "Li County",
+      "desc": "county in Sichuan, China"
+    },
+    {
+      "id": "Q3424696",
+      "label": "Ren Yu",
+      "desc": "painter (1853-1901)"
+    },
+    {
+      "id": "Q1465351",
+      "label": "Lifan Group",
+      "desc": "Chinese motorcycle and automobile manufacturer"
+    },
+    {
+      "id": "Q16921702",
+      "label": "Chen Yu",
+      "desc": "Qing dynasty person CBDB = 58815"
+    },
+    {
+      "id": "Q114423523",
+      "label": "Lifan Wang",
+      "desc": "researcher"
+    }
+  ],
+  "Gonow": [
+    {
+      "id": "Q197541",
+      "label": "Gonow",
+      "desc": "company"
+    },
+    {
+      "id": "Q1537242",
+      "label": "Gonow GX6",
+      "desc": "car model"
+    },
+    {
+      "id": "Q1735662",
+      "label": "Gonow Troy"
+    },
+    {
+      "id": "Q63521134",
+      "label": "Gonowlia",
+      "desc": "parish of Nicholson County, New South Wales, Australia"
+    },
+    {
+      "id": "Q63523768",
+      "label": "Gonowlia",
+      "desc": "parish of Franklin County, New South Wales, Australia"
+    }
+  ],
+  "SNVI": [
+    {
+      "id": "Q2381695",
+      "label": "SNVI",
+      "desc": "vehicle and bus manufacturing company"
+    },
+    {
+      "id": "Q20448829",
+      "label": "Mello Viana Airport",
+      "desc": "airport in Brazil"
+    },
+    {
+      "id": "Q21034334",
+      "label": "SNVI K 66"
+    },
+    {
+      "id": "Q12217438",
+      "label": "SNVI TB 400"
+    },
+    {
+      "id": "Q21656774",
+      "label": "SNVI M 120"
+    }
+  ],
+  "Kaiyi": [
+    {
+      "id": "Q50379347",
+      "label": "Kaiyi Auto",
+      "desc": "car manufacturer"
+    },
+    {
+      "id": "Q140032308",
+      "label": "Quanzhou Kaiyi Industry & Trade Co., Ltd.",
+      "desc": "Chinese manufacturing company based in Quanzhou, specializing in industrial diamond tools"
+    },
+    {
+      "id": "Q45702744",
+      "label": "Gu Tianlang",
+      "desc": "Qing dynasty person CBDB = 86248"
+    },
+    {
+      "id": "Q15942502",
+      "label": "Kaiying Jin"
+    },
+    {
+      "id": "Q130935863",
+      "label": "Kaiyi Huang",
+      "desc": "researcher"
+    }
+  ],
+  "Jetour": [
+    {
+      "id": "Q115925803",
+      "label": "Jetour Dashing",
+      "desc": "Chinese compact crossover"
+    },
+    {
+      "id": "Q98145436",
+      "label": "Jetour",
+      "desc": "Chinese automotive brand owned by Chery"
+    },
+    {
+      "id": "Q130612019",
+      "label": "Jetour X50"
+    },
+    {
+      "id": "Q142314846",
+      "label": "Jetour TX",
+      "desc": "Battery electric compact crossover SUV"
+    },
+    {
+      "id": "Q85771148",
+      "label": "Jetour X90",
+      "desc": "Chinese mid-size crossover"
+    }
+  ],
+  "JAC Motors": [
+    {
+      "id": "Q545579",
+      "label": "JAC Group",
+      "desc": "Chinese state-owned automobile and commercial vehicle manufacturer"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "nhtsa": {
+    "pairs": 2770,
+    "rawRows": 2770,
+    "makesFetched": 168
+  },
+  "epa": {
+    "pairs": 5769,
+    "rawRows": 50744,
+    "uniquePairs": 5769
+  },
+  "gor3a": {
+    "pairs": 3638,
+    "rawRows": 3640,
+    "bad": 0
+  },
+  "vehiclesdb": {
+    "pairs": 7615,
+    "rawRows": 8077,
+    "skipped": {
+      "motorcycle": 6398,
+      "moped": 1529,
+      "bus": 438
+    }
+  },
+  "elyesder": {
+    "pairs": 3540,
+    "rawRows": 28311,
+    "uniquePairs": 3540
+  },
+  "wikidata": {
+    "pairs": 86,
+    "rawRows": 86,
+    "skipped": 7
+  },
+  "wikipedia": {
+    "pairs": 150,
+    "rawRows": 150
+  },
+  "totalRows": 18310,
+  "uniqueMakes": 652,
+  "dzRows": 6701,
+  "dzMakes": 40,
+  "dzMakeNames": [
+    "BAIC",
+    "BYD",
+    "Chery",
+    "Chevrolet",
+    "Citroën",
+    "Dacia",
+    "DFSK",
+    "Dodge",
+    "FAW",
+    "Fiat",
+    "Ford",
+    "Geely",
+    "GMC",
+    "Gonow",
+    "Higer",
+    "Hyundai",
+    "Isuzu",
+    "JAC",
+    "Jeep",
+    "Jetour",
+    "Kaiyi",
+    "Kia",
+    "Lifan",
+    "Mazda",
+    "MG",
+    "Mitsubishi",
+    "Mitsubishi Fuso",
+    "Nissan",
+    "Opel",
+    "Peugeot",
+    "Piaggio",
+    "Renault",
+    "SEAT",
+    "Škoda",
+    "SNVI",
+    "Soueast",
+    "SsangYong",
+    "Suzuki",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "withYears": 10645,
+  "multiSource": 2962,
+  "rowsBySource": {
+    "nhtsa": 2770,
+    "epa": 5769,
+    "gor3a": 3638,
+    "vehiclesdb": 7615,
+    "elyesder": 3540,
+    "wikidata": 86,
+    "wikipedia": 150
+  }
+}
